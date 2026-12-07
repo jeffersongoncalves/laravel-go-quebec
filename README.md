@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 (Act respecting the protection of personal information in the private sector) core for [Laravel for Go](https://go.laravel.com): personal and sensitive information, information communicated outside Quebec and information collected with profiling technology, typed on each column, on top of the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine (inventory, export, anonymization, retention, audit log, consent ledger).
 
 Go port of [jeffersongoncalves/laravel-quebec](https://github.com/jeffersongoncalves/laravel-quebec).
